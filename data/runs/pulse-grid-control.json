@@ -1,0 +1,31 @@
+{
+  "id": "pulse-grid-control",
+  "name": "Pulse Grid · raw one-shot",
+  "categoryId": "browser-game",
+  "briefVersion": "v1.1.0",
+  "completedAt": "2026-08-12T16:30:00Z",
+  "mode": "one-shot",
+  "pairId": "pulse-grid-v1-1",
+  "models": [
+    { "role": "build", "name": "Qwen3 Coder" }
+  ],
+  "harness": "Claude Code · raw prompt",
+  "cost": { "kind": "known", "amount": 0.92, "currency": "USD" },
+  "thumbnail": {
+    "alt": "Illustrative Pulse Grid game board with disconnected amber tiles",
+    "surface": "#F1E4D4",
+    "ink": "#3D2A17",
+    "accent": "#CF772B",
+    "motif": "maze",
+    "label": "04:19 · chain 03"
+  },
+  "repositoryUrl": "https://github.com/shftwst/faff-labs-experiment-faff-lab-frontier-one-shot/blob/main/data/runs/pulse-grid-control.json",
+  "results": [
+    { "criterionId": "playable-loop", "status": "pass", "note": "The main loop and restart work." },
+    { "criterionId": "input", "status": "fail", "note": "Keyboard focus reaches tiles but arrow-key movement is absent." },
+    { "criterionId": "feedback", "status": "pass", "note": "Timer and signal path are clear." },
+    { "criterionId": "persistence", "status": "fail", "note": "The best score resets after reload." },
+    { "criterionId": "motion", "status": "fail", "note": "The reduced-motion preference is not read." }
+  ],
+  "provenance": "illustrative"
+}

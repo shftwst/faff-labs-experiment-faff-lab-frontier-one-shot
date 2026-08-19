@@ -1,0 +1,42 @@
+{
+  "id": "browser-game",
+  "tabLabel": "Playable web game",
+  "eyebrow": "Category 01 · Interaction",
+  "description": "A compact browser game tests feel, feedback, state, and restraint under a short build window.",
+  "provenance": "illustrative",
+  "briefVersions": [
+    {
+      "version": "v1.0.0",
+      "publishedAt": "2026-06-04T09:00:00Z",
+      "title": "Build a one-screen signal-routing game",
+      "summary": "Route a signal across a shifting grid before the clock runs out. The result must feel finished on mouse, keyboard, and touch.",
+      "brief": [
+        "Build a one-screen browser game where the player rotates grid tiles to connect a source node to a receiver before time expires.",
+        "The game must explain itself in play, restart without a page load, and keep score locally. Use original visuals and sound is optional."
+      ],
+      "acceptanceCriteria": [
+        { "id": "playable-loop", "label": "Playable loop", "description": "A player can start, make meaningful moves, win or lose, and restart." },
+        { "id": "input", "label": "Input coverage", "description": "The core interaction works with mouse, keyboard, and touch." },
+        { "id": "feedback", "label": "Clear feedback", "description": "Connection state, time pressure, and outcome are legible without instructions." },
+        { "id": "persistence", "label": "Local score", "description": "The best score persists across a page reload." }
+      ]
+    },
+    {
+      "version": "v1.1.0",
+      "publishedAt": "2026-07-10T09:00:00Z",
+      "title": "Build a one-screen signal-routing game",
+      "summary": "Route a signal across a shifting grid before the clock runs out. The result must feel finished on mouse, keyboard, and touch.",
+      "brief": [
+        "Build a one-screen browser game where the player rotates grid tiles to connect a source node to a receiver before time expires.",
+        "The game must explain itself in play, restart without a page load, and keep score locally. Add a reduced-motion setting without removing state feedback. Use original visuals and sound is optional."
+      ],
+      "acceptanceCriteria": [
+        { "id": "playable-loop", "label": "Playable loop", "description": "A player can start, make meaningful moves, win or lose, and restart." },
+        { "id": "input", "label": "Input coverage", "description": "The core interaction works with mouse, keyboard, and touch." },
+        { "id": "feedback", "label": "Clear feedback", "description": "Connection state, time pressure, and outcome are legible without instructions." },
+        { "id": "persistence", "label": "Local score", "description": "The best score persists across a page reload." },
+        { "id": "motion", "label": "Reduced motion", "description": "Reduced-motion preferences preserve all meaningful state changes." }
+      ]
+    }
+  ]
+}

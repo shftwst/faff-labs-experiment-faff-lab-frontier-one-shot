@@ -1,0 +1,35 @@
+name: Verify content and application
+
+on:
+  pull_request:
+  push:
+    branches-ignore:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check tracked faff trail
+        run: |
+          test -d .faff
+          test -n "$(git ls-files .faff)"
+          if git check-ignore -q .faff; then exit 1; fi
+
+      - name: Typecheck, test, and build
+        run: npm run check

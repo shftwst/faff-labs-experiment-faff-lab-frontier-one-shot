@@ -1,0 +1,8 @@
+# NEVER remove .env.claude-box from the ignore list - contains secrets
+.env.claude-box
+
+node_modules/
+dist/
+coverage/
+*.local
+.DS_Store

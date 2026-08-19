@@ -1,0 +1,37 @@
+{
+  "id": "pulse-grid-faff",
+  "name": "Pulse Grid · governed build",
+  "categoryId": "browser-game",
+  "briefVersion": "v1.1.0",
+  "completedAt": "2026-08-12T16:30:00Z",
+  "mode": "faff",
+  "pairId": "pulse-grid-v1-1",
+  "models": [
+    { "role": "orchestrator", "name": "Claude Sonnet 4.5" },
+    { "role": "build", "name": "Qwen3 Coder" },
+    { "role": "adversarial review", "name": "GLM-5" }
+  ],
+  "harness": "Claude Code · faff lights-out",
+  "cost": { "kind": "known", "amount": 3.84, "currency": "USD" },
+  "thumbnail": {
+    "alt": "Illustrative Pulse Grid game board with connected signal tiles",
+    "surface": "#DCE8E0",
+    "ink": "#16352C",
+    "accent": "#287B64",
+    "motif": "maze",
+    "label": "06:42 · chain 08"
+  },
+  "repositoryUrl": "https://github.com/shftwst/faff-labs-experiment-faff-lab-frontier-one-shot/blob/main/data/runs/pulse-grid-faff.json",
+  "faff": {
+    "version": "0.18.0",
+    "config": "tracking:\n  tracker: github\n  repo: example/pulse-grid\n\nslots:\n  review: faffter-dark-adversarial-review\n  spec_review: faffter-dark-spec-review\n\ngates:\n  fallback: fail-closed\n\nbudget:\n  tokens: 50000000\n  on_estimate_only: warn\n\nconvergence:\n  enabled: true\n  max_waves: 6"
+  },
+  "results": [
+    { "criterionId": "playable-loop", "status": "pass", "note": "Three complete game states and instant restart were exercised." },
+    { "criterionId": "input", "status": "pass", "note": "Mouse, touch, and roving keyboard focus passed the holdout." },
+    { "criterionId": "feedback", "status": "pass", "note": "Connection and outcome remain legible without sound." },
+    { "criterionId": "persistence", "status": "pass", "note": "Best score survives reload through local storage." },
+    { "criterionId": "motion", "status": "pass", "note": "Motion is removed while colour and labels retain state." }
+  ],
+  "provenance": "illustrative"
+}

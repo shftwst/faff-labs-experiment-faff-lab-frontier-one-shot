@@ -1,0 +1,36 @@
+{
+  "id": "tiny-link",
+  "name": "Tiny Link",
+  "categoryId": "url-service",
+  "briefVersion": "v2.0.0",
+  "completedAt": "2026-08-03T08:40:00Z",
+  "mode": "faff",
+  "models": [
+    { "role": "orchestrator", "name": "small-orchestrator-2" },
+    { "role": "build", "name": "small-build-1" }
+  ],
+  "harness": "Claude Code · faff lights-out",
+  "cost": { "kind": "known", "amount": 1.17, "currency": "USD" },
+  "thumbnail": {
+    "alt": "Illustrative Tiny Link route list with compact blue blocks",
+    "surface": "#DDE4EF",
+    "ink": "#1C2D48",
+    "accent": "#4D6FA9",
+    "motif": "blocks",
+    "label": "12 routes · 99.9%"
+  },
+  "repositoryUrl": "https://github.com/shftwst/faff-labs-experiment-faff-lab-frontier-one-shot/blob/main/data/runs/tiny-link.json",
+  "faff": {
+    "version": "0.18.0",
+    "config": "tracking:\n  tracker: github\n  repo: example/tiny-link\n\nslots:\n  review: faffter-dark-adversarial-review\n  spec_review: faffter-dark-spec-review\n\ngates:\n  fallback: fail-closed\n\nbudget:\n  tokens: 25000000\n\nconvergence:\n  enabled: true\n  max_waves: 4"
+  },
+  "results": [
+    { "criterionId": "create", "status": "pass", "note": "Valid destinations receive a random alias." },
+    { "criterionId": "redirect", "status": "pass", "note": "Redirect and missing-link behaviour passed." },
+    { "criterionId": "custom", "status": "fail", "note": "Custom aliases are not included in this slice." },
+    { "criterionId": "durability", "status": "pass", "note": "Links survive a restart." },
+    { "criterionId": "operations", "status": "pass", "note": "Health and restore notes are present." },
+    { "criterionId": "delivery", "status": "pass", "note": "Deployment follows a passing main build." }
+  ],
+  "provenance": "illustrative"
+}

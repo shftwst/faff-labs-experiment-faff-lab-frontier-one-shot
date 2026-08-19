@@ -1,0 +1,38 @@
+{
+  "id": "relay-faff",
+  "name": "Relay · governed build",
+  "categoryId": "url-service",
+  "briefVersion": "v2.0.0",
+  "completedAt": "2026-08-16T13:15:00Z",
+  "mode": "faff",
+  "pairId": "relay-v2",
+  "models": [
+    { "role": "orchestrator", "name": "Claude Sonnet 4.5" },
+    { "role": "build", "name": "Qwen3 Coder" },
+    { "role": "holdout", "name": "Gemini 2.5 Flash" }
+  ],
+  "harness": "Claude Code · faff lights-out",
+  "cost": { "kind": "known", "amount": 11.63, "currency": "USD" },
+  "thumbnail": {
+    "alt": "Illustrative Relay service dashboard with healthy route lines",
+    "surface": "#D9E7E8",
+    "ink": "#17383B",
+    "accent": "#287D83",
+    "motif": "routes",
+    "label": "healthy · 18 ms"
+  },
+  "repositoryUrl": "https://github.com/shftwst/faff-labs-experiment-faff-lab-frontier-one-shot/blob/main/data/runs/relay-faff.json",
+  "faff": {
+    "version": "0.18.0",
+    "config": "tracking:\n  tracker: github\n  repo: example/relay\n\nslots:\n  review: faffter-dark-adversarial-review\n  spec_review: faffter-dark-spec-review\n  concurrency: faffter-dark-concurrency-parallel\n\ngates:\n  fallback: fail-closed\n\nbudget:\n  tokens: 80000000\n  at_ceiling: escalate\n\nconvergence:\n  enabled: true\n  max_waves: 8"
+  },
+  "results": [
+    { "criterionId": "create", "status": "pass", "note": "UI and API reject non-HTTP destinations and return a short URL." },
+    { "criterionId": "redirect", "status": "pass", "note": "Known aliases redirect and missing aliases return 404." },
+    { "criterionId": "custom", "status": "pass", "note": "Reserved and duplicate aliases return conflict responses." },
+    { "criterionId": "durability", "status": "pass", "note": "Restart verification preserved seeded and newly created links." },
+    { "criterionId": "operations", "status": "pass", "note": "Health status, backups, and restore rehearsal were checked." },
+    { "criterionId": "delivery", "status": "pass", "note": "A passing main build triggers deployment automatically." }
+  ],
+  "provenance": "illustrative"
+}

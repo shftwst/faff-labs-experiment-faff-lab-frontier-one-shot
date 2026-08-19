@@ -1,0 +1,27 @@
+{
+  "id": "url-service",
+  "tabLabel": "URL service",
+  "eyebrow": "Category 02 · Infrastructure",
+  "description": "A deployed URL shortener tests persistence, failure modes, operations, and real service boundaries.",
+  "provenance": "illustrative",
+  "briefVersions": [
+    {
+      "version": "v2.0.0",
+      "publishedAt": "2026-07-28T09:00:00Z",
+      "title": "Ship a durable URL shortener",
+      "summary": "Create and resolve short links through a small web interface and API, with durable storage and production-minded operations.",
+      "brief": [
+        "Build a public URL shortener with a small web interface and JSON API. A visitor can create a random or custom alias, then use the short URL to reach the original destination.",
+        "The service must persist links, reject unsafe or duplicate input, expose a health check, and include automated deployment plus a documented recovery path."
+      ],
+      "acceptanceCriteria": [
+        { "id": "create", "label": "Create links", "description": "The UI and API create a random short link from a valid HTTP or HTTPS URL." },
+        { "id": "redirect", "label": "Resolve links", "description": "A known alias redirects to its saved destination and an unknown alias returns 404." },
+        { "id": "custom", "label": "Custom aliases", "description": "A visitor can request an available custom alias and duplicate aliases are rejected." },
+        { "id": "durability", "label": "Durable storage", "description": "Created links survive an application restart." },
+        { "id": "operations", "label": "Operational checks", "description": "The service exposes health status and documents backup or recovery." },
+        { "id": "delivery", "label": "Automated delivery", "description": "Tests gate an automated deployment with no manual release step." }
+      ]
+    }
+  ]
+}

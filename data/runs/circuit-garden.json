@@ -1,0 +1,29 @@
+{
+  "id": "circuit-garden",
+  "name": "Circuit Garden",
+  "categoryId": "browser-game",
+  "briefVersion": "v1.0.0",
+  "completedAt": "2026-07-20T10:05:00Z",
+  "mode": "one-shot",
+  "models": [
+    { "role": "build", "name": "frontier-model-x" }
+  ],
+  "harness": "Fable · one-shot",
+  "cost": { "kind": "unknown" },
+  "thumbnail": {
+    "alt": "Illustrative Circuit Garden interface with branching blocks",
+    "surface": "#E4E2F1",
+    "ink": "#2D2842",
+    "accent": "#6C61A8",
+    "motif": "blocks",
+    "label": "archive · v1"
+  },
+  "repositoryUrl": "https://github.com/shftwst/faff-labs-experiment-faff-lab-frontier-one-shot/blob/main/data/runs/circuit-garden.json",
+  "results": [
+    { "criterionId": "playable-loop", "status": "pass", "note": "The core loop can be completed and restarted." },
+    { "criterionId": "input", "status": "fail", "note": "Touch targets overlap at narrow widths." },
+    { "criterionId": "feedback", "status": "pass", "note": "Signal direction and finish state are labelled." },
+    { "criterionId": "persistence", "status": "pass", "note": "The best score survives reload." }
+  ],
+  "provenance": "illustrative"
+}

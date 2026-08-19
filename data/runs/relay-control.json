@@ -1,0 +1,32 @@
+{
+  "id": "relay-control",
+  "name": "Relay · frontier one-shot",
+  "categoryId": "url-service",
+  "briefVersion": "v2.0.0",
+  "completedAt": "2026-08-16T13:15:00Z",
+  "mode": "one-shot",
+  "pairId": "relay-v2",
+  "models": [
+    { "role": "build", "name": "frontier-model-x" }
+  ],
+  "harness": "Fable · one-shot",
+  "cost": { "kind": "unknown" },
+  "thumbnail": {
+    "alt": "Illustrative Relay service dashboard with a warning route",
+    "surface": "#EFE3D4",
+    "ink": "#3F2D1B",
+    "accent": "#C86E29",
+    "motif": "routes",
+    "label": "degraded · 61 ms"
+  },
+  "repositoryUrl": "https://github.com/shftwst/faff-labs-experiment-faff-lab-frontier-one-shot/blob/main/data/runs/relay-control.json",
+  "results": [
+    { "criterionId": "create", "status": "pass", "note": "UI and API create random aliases." },
+    { "criterionId": "redirect", "status": "pass", "note": "Known aliases redirect and missing aliases return 404." },
+    { "criterionId": "custom", "status": "pass", "note": "Custom aliases and duplicate detection work." },
+    { "criterionId": "durability", "status": "pass", "note": "Links remain after an application restart." },
+    { "criterionId": "operations", "status": "fail", "note": "The health endpoint does not verify the persistence layer." },
+    { "criterionId": "delivery", "status": "fail", "note": "Deployment is documented but requires a manual command." }
+  ],
+  "provenance": "illustrative"
+}
