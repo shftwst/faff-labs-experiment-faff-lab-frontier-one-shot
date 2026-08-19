@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "measurement": {
+    "session_id": "01a01a48-4660-7ca3-9bdf-4b39e38526a7",
+    "session_start": "2026-08-19T13:48:59.380Z",
+    "measurement_end": "2026-08-19T15:40:55.098Z",
+    "transcript_snapshot_at": "2026-08-19T15:43:40Z",
+    "wall_clock_seconds": 6715.718,
+    "turns": 10,
+    "usage_records": 174,
+    "tool_calls": 159,
+    "transcript_files": 7,
+    "self_measured_from_transcript": true,
+    "bookkeeping_excluded": true,
+    "final_message_excluded": true,
+    "authoritative_source": "transcripts/*.jsonl"
+  },
+  "harness": {
+    "name": "Codex CLI",
+    "version": "0.148.0",
+    "originator": "codex-tui",
+    "source": "cli"
+  },
+  "models": {
+    "primary": {
+      "id": "gpt-5.6-sol",
+      "reasoning_effort": "ultra",
+      "turns": 1
+    },
+    "subagents": [
+      {
+        "id": "gpt-5.6-sol",
+        "reasoning_effort": "high",
+        "turns": 4
+      },
+      {
+        "id": "gpt-5.6-terra",
+        "reasoning_effort": "high",
+        "turns": 4
+      },
+      {
+        "id": "gpt-5.6-luna",
+        "reasoning_effort": "high",
+        "turns": 1
+      }
+    ]
+  },
+  "token_totals": {
+    "input_tokens": 13049187,
+    "output_tokens": 124407,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 12415488
+  },
+  "phases": [
+    {
+      "phase": "Session open, no recorded model activity",
+      "start": "2026-08-19T13:48:59.380Z",
+      "end": "2026-08-19T15:13:07.772Z",
+      "wall_seconds": 5048.392,
+      "turns": 0,
+      "usage_records": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    {
+      "phase": "Brief, instructions, and faff reference research",
+      "start": "2026-08-19T15:13:07.772Z",
+      "end": "2026-08-19T15:15:40.000Z",
+      "wall_seconds": 152.228,
+      "turns": 4,
+      "usage_records": 35,
+      "input_tokens": 1333284,
+      "output_tokens": 15557,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1145088
+    },
+    {
+      "phase": "Scaffolding, content model, and fixtures",
+      "start": "2026-08-19T15:15:40.000Z",
+      "end": "2026-08-19T15:20:27.000Z",
+      "wall_seconds": 287,
+      "turns": 0,
+      "usage_records": 25,
+      "input_tokens": 1502735,
+      "output_tokens": 23579,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1437440
+    },
+    {
+      "phase": "Core interface implementation",
+      "start": "2026-08-19T15:20:27.000Z",
+      "end": "2026-08-19T15:27:23.000Z",
+      "wall_seconds": 416,
+      "turns": 0,
+      "usage_records": 4,
+      "input_tokens": 218377,
+      "output_tokens": 27013,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 198656
+    },
+    {
+      "phase": "Tests, workflows, and initial QA",
+      "start": "2026-08-19T15:27:23.000Z",
+      "end": "2026-08-19T15:30:50.000Z",
+      "wall_seconds": 207,
+      "turns": 0,
+      "usage_records": 17,
+      "input_tokens": 1489125,
+      "output_tokens": 9075,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 1433344
+    },
+    {
+      "phase": "Independent review and rework",
+      "start": "2026-08-19T15:30:50.000Z",
+      "end": "2026-08-19T15:37:43.000Z",
+      "wall_seconds": 413,
+      "turns": 6,
+      "usage_records": 75,
+      "input_tokens": 6066798,
+      "output_tokens": 43168,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 5782784
+    },
+    {
+      "phase": "Final verification, commit, and deployment",
+      "start": "2026-08-19T15:37:43.000Z",
+      "end": "2026-08-19T15:40:55.098Z",
+      "wall_seconds": 192.098,
+      "turns": 0,
+      "usage_records": 18,
+      "input_tokens": 2438868,
+      "output_tokens": 6015,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2418176
+    }
+  ],
+  "tools": [
+    {
+      "tool": "exec_command",
+      "calls": 117,
+      "results": 117,
+      "result_characters": 1085712,
+      "result_token_weight_estimate": 271428
+    },
+    {
+      "tool": "apply_patch",
+      "calls": 23,
+      "results": 23,
+      "result_characters": 2691,
+      "result_token_weight_estimate": 673
+    },
+    {
+      "tool": "spawn_agent",
+      "calls": 6,
+      "results": 6,
+      "result_characters": 228,
+      "result_token_weight_estimate": 57
+    },
+    {
+      "tool": "followup_task",
+      "calls": 3,
+      "results": 3,
+      "result_characters": 0,
+      "result_token_weight_estimate": 0
+    },
+    {
+      "tool": "wait_agent",
+      "calls": 3,
+      "results": 3,
+      "result_characters": 141,
+      "result_token_weight_estimate": 36
+    },
+    {
+      "tool": "write_stdin",
+      "calls": 3,
+      "results": 3,
+      "result_characters": 6759,
+      "result_token_weight_estimate": 1690
+    },
+    {
+      "tool": "send_message",
+      "calls": 2,
+      "results": 2,
+      "result_characters": 0,
+      "result_token_weight_estimate": 0
+    },
+    {
+      "tool": "update_plan",
+      "calls": 2,
+      "results": 2,
+      "result_characters": 234,
+      "result_token_weight_estimate": 59
+    }
+  ],
+  "tool_result_weight": {
+    "method": "ceil(result character count divided by 4)",
+    "exact_per_tool_tokens_available": false,
+    "estimated_tokens_total": 273943,
+    "result_characters_total": 1095765
+  },
+  "waste_analysis": {
+    "segments": [
+      {
+        "segment": "Staged secret-scan false positive investigation",
+        "start": "2026-08-19T15:38:08.000Z",
+        "end": "2026-08-19T15:39:12.000Z",
+        "usage_records": 8,
+        "input_tokens": 1066725,
+        "output_tokens": 3949,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 1057792,
+        "input_share_percent": 8.17,
+        "outcome": "A shell-array delimiter was treated as an environment value. The scan was narrowed to the protected scalar keys and two trailing blank lines were removed."
+      },
+      {
+        "segment": "Unavailable browser-controller setup",
+        "start": "2026-08-19T15:29:56.000Z",
+        "end": "2026-08-19T15:30:09.000Z",
+        "usage_records": 4,
+        "input_tokens": 364877,
+        "output_tokens": 662,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 356352,
+        "input_share_percent": 2.8,
+        "outcome": "The required browser controller was not exposed, so no screenshot was produced. DOM, accessibility, and contrast checks were used."
+      },
+      {
+        "segment": "Modal inert assertion retry",
+        "start": "2026-08-19T15:35:03.000Z",
+        "end": "2026-08-19T15:35:24.000Z",
+        "usage_records": 3,
+        "input_tokens": 361607,
+        "output_tokens": 1648,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 355584,
+        "input_share_percent": 2.77,
+        "outcome": "The first assertion assumed a production root element that jsdom does not create. Inertness was moved to the rendered site shell."
+      },
+      {
+        "segment": "SSH commit-signing retry",
+        "start": "2026-08-19T15:39:14.000Z",
+        "end": "2026-08-19T15:39:21.000Z",
+        "usage_records": 2,
+        "input_tokens": 272324,
+        "output_tokens": 322,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 269824,
+        "input_share_percent": 2.09,
+        "outcome": "The configured signing key required an unavailable passphrase. The retry disabled signing for that commit only."
+      },
+      {
+        "segment": "Initial component-test correction",
+        "start": "2026-08-19T15:28:32.000Z",
+        "end": "2026-08-19T15:28:51.000Z",
+        "usage_records": 3,
+        "input_tokens": 243051,
+        "output_tokens": 3668,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 231680,
+        "input_share_percent": 1.86,
+        "outcome": "Two assertions mismatched the clipboard stub and a composite version label. Both tests were corrected."
+      },
+      {
+        "segment": "Action-version command quoting retry",
+        "start": "2026-08-19T15:29:00.000Z",
+        "end": "2026-08-19T15:29:14.000Z",
+        "usage_records": 1,
+        "input_tokens": 85780,
+        "output_tokens": 564,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 84736,
+        "input_share_percent": 0.66,
+        "outcome": "The first GitHub Actions release query had invalid shell quoting. The second query succeeded."
+      }
+    ],
+    "selected_segment_totals": {
+      "input_tokens": 2394364,
+      "output_tokens": 10813,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 2355968,
+      "input_share_percent": 18.35
+    }
+  },
+  "notes": [
+    "Token totals are the sum of payload.info.last_token_usage across token_count records through the measurement end.",
+    "The transcript field cached_input_tokens is reported as cache_read_input_tokens. The field cache_write_input_tokens is reported as cache_creation_input_tokens.",
+    "Input, output, cache creation, and cache read totals are separate and are not collapsed into one number.",
+    "Per-tool result token weights are estimates because the transcript records result text but no usage value per tool output.",
+    "Phase turn counts count turn_context records by their start time. The primary turn spans several later phases.",
+    "The transcript snapshot is the authoritative source. This bookkeeping work and the final message are excluded from the measured window."
+  ]
+}
